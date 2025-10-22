@@ -1,0 +1,1092 @@
+from,to,fromPersonality,toPersonality
+Kuramon,Pagumon,Sly,Strategic
+Kuramon,Tsumemon,Sly,Sly
+Choromon,Kapurimon,Friendly,Friendly
+Dodomon,Wanyamon,Reckless,Zealous
+Dodomon,Dorimon,Reckless,Reckless
+Pabumon,Motimon,Tolerant,Tolerant
+Pabumon,Yokomon,Tolerant,Sly
+Pabumon,Tanemon,Tolerant,Sociable
+Punimon,Tsunomon,Friendly,Friendly
+Punimon,Nyaromon,Friendly,Devoted
+Botamon,Koromon,Daring,Daring
+Poyomon,Bukamon,Enlightened,Reckless
+Poyomon,Tokomon,Enlightened,Enlightened
+Kapurimon,Hagurumon,Friendly,Sociable
+Kapurimon,Kokuwamon,Friendly,Zealous
+Kapurimon,ToyAgumon,Friendly,Friendly
+Kapurimon,Solarmon,Friendly,Sociable
+Koromon,Agumon,Daring,Daring
+Koromon,Guilmon,Daring,Daring
+Koromon,Dracomon,Daring,Reckless
+Koromon,Kotemon,Daring,Opportunistic
+Koromon,Betamon,Daring,Strategic
+Koromon,Shoutmon,Daring,Daring
+Tanemon,FunBeemon,Sociable,Opportunistic
+Tanemon,Lalamon,Sociable,Sociable
+Tanemon,Palmon,Sociable,Sociable
+Tanemon,Mushroomon,Sociable,Friendly
+Tanemon,Floramon,Sociable,Strategic
+Tsunomon,Goblimon,Friendly,Daring
+Tsunomon,Veemon,Friendly,Zealous
+Tsunomon,Gabumon,Friendly,Sociable
+Tsunomon,Ryudamon,Friendly,Zealous
+Tsunomon,Elecmon,Friendly,Friendly
+Tsunomon,Zubamon,Friendly,Zealous
+Tsumemon,Dracmon,Sly,Reckless
+Tsumemon,Shamamon,Sly,Sociable
+Tsumemon,Gabumon (Black),Sly,Sly
+Tsumemon,Keramon,Sly,Sly
+Tokomon,Patamon,Enlightened,Enlightened
+Tokomon,Coronamon,Enlightened,Daring
+Tokomon,Terriermon,Enlightened,Tolerant
+Tokomon,Armadillomon,Enlightened,Overprotective
+Tokomon,Lucemon,Enlightened,Enlightened
+Dorimon,Dorumon,Reckless,Reckless
+Dorimon,Monodramon,Reckless,Reckless
+Dorimon,SnowGoblimon,Reckless,Friendly
+Dorimon,Lopmon,Reckless,Strategic
+Nyaromon,Lunamon,Devoted,Enlightened
+Nyaromon,Kudamon,Devoted,Strategic
+Nyaromon,Salamon,Devoted,Tolerant
+Nyaromon,Huckmon,Devoted,Friendly
+Pagumon,Impmon,Strategic,Sly
+Pagumon,DemiDevimon,Strategic,Enlightened
+Pagumon,Gazimon,Strategic,Daring
+Pagumon,Otamamon,Strategic,Sly
+Yokomon,Biyomon,Sly,Tolerant
+Yokomon,Penmon,Sly,Daring
+Yokomon,Falcomon,Sly,Friendly
+Yokomon,Hawkmon,Sly,Sociable
+Yokomon,Hyokomon,Sly,Reckless
+Yokomon,Muchomon,Sly,Devoted
+Bukamon,Kamemon,Reckless,Friendly
+Bukamon,Crabmon,Reckless,Opportunistic
+Bukamon,Gomamon,Reckless,Reckless
+Bukamon,Gizamon,Reckless,Daring
+Bukamon,Syakomon,Reckless,Daring
+Motimon,Chuumon,Tolerant,Sociable
+Motimon,Tentomon,Tolerant,Sly
+Motimon,Wormmon,Tolerant,Tolerant
+Motimon,Gotsumon,Tolerant,Friendly
+Wanyamon,Gaomon,Zealous,Zealous
+Wanyamon,Tapirmon,Zealous,Tolerant
+Wanyamon,Bearmon,Zealous,Reckless
+Wanyamon,Renamon,Zealous,Enlightened
+Agumon,Raptordramon,Daring,Friendly
+Agumon,GeoGreymon,Daring,Friendly
+Agumon,Numemon,Daring,Reckless
+Agumon,Greymon,Daring,Daring
+Agumon,Coredramon (Green),Daring,Reckless
+Agumon,Agumon (Bond of Bravery),Daring,Brave
+Kudamon,Airdramon,Strategic,Reckless
+Kudamon,Reppamon,Strategic,Strategic
+Kudamon,Angemon,Strategic,Enlightened
+Kudamon,Ginryumon,Strategic,Zealous
+Kudamon,Sorcermon,Strategic,Strategic
+Kudamon,Lobomon,Strategic,Friendly
+Gomamon,Mojyamon,Reckless,Tolerant
+Gomamon,Ikkakumon,Reckless,Reckless
+Gomamon,Frigimon,Reckless,Friendly
+Gomamon,Hyogamon,Reckless,Friendly
+Gomamon,IceDevimon,Reckless,Enlightened
+Coronamon,Agunimon,Daring,Zealous
+Coronamon,Firamon,Daring,Daring
+Coronamon,Meramon,Daring,Zealous
+Coronamon,Growlmon,Daring,Daring
+Coronamon,BaoHuckmon,Daring,Friendly
+Coronamon,Birdramon,Daring,Tolerant
+Zubamon,Musyamon,Zealous,Reckless
+Zubamon,Buraimon,Zealous,Reckless
+Zubamon,Tankmon,Zealous,Friendly
+Zubamon,ZubaEagermon,Zealous,Zealous
+Zubamon,Ankylomon,Zealous,Overprotective
+Zubamon,Guardromon (Gold),Zealous,Sociable
+Solarmon,Starmon,Sociable,Sociable
+Solarmon,GoldNumemon,Sociable,Sociable
+Solarmon,Meramon,Sociable,Zealous
+Solarmon,Guardromon (Gold),Sociable,Sociable
+Terriermon,Mojyamon,Tolerant,Tolerant
+Terriermon,Lekismon,Tolerant,Enlightened
+Terriermon,Gawappamon,Tolerant,Friendly
+Terriermon,Gargomon,Tolerant,Tolerant
+Terriermon,Rapidmon (Armor),Tolerant,Sociable
+Tentomon,Kabuterimon,Sly,Sly
+Tentomon,Sunflowmon,Sly,Sociable
+Tentomon,Kuwagamon,Sly,Zealous
+Tentomon,Waspmon,Sly,Opportunistic
+Tentomon,Snimon,Sly,Sociable
+ToyAgumon,Blimpmon,Friendly,Sociable
+ToyAgumon,Deputymon,Friendly,Friendly
+ToyAgumon,Raremon,Friendly,Reckless
+ToyAgumon,Tankmon,Friendly,Friendly
+ToyAgumon,Gargomon,Friendly,Tolerant
+Tapirmon,Meramon,Tolerant,Zealous
+Tapirmon,Garurumon,Tolerant,Friendly
+Tapirmon,Bakemon,Tolerant,Strategic
+Tapirmon,Unimon,Tolerant,Strategic
+Tapirmon,Kyubimon,Tolerant,Enlightened
+Hyokomon,Peckmon,Reckless,Friendly
+Hyokomon,Birdramon,Reckless,Tolerant
+Hyokomon,Dinohyumon,Reckless,Reckless
+Hyokomon,Buraimon,Reckless,Reckless
+Biyomon,Aquilamon,Tolerant,Sociable
+Biyomon,Birdramon,Tolerant,Tolerant
+Biyomon,Unimon,Tolerant,Strategic
+Biyomon,Wizardmon,Tolerant,Enlightened
+Falcomon,Peckmon,Friendly,Friendly
+Falcomon,Ginryumon,Friendly,Zealous
+Falcomon,Kiwimon,Friendly,Strategic
+Salamon,Gatomon,Tolerant,Tolerant
+Salamon,Sangloupmon,Tolerant,Zealous
+Salamon,Dobermon,Tolerant,Sociable
+Salamon,Ikkakumon,Tolerant,Reckless
+Salamon,Veedramon,Tolerant,Zealous
+Salamon,Drimogemon,Tolerant,Zealous
+Bearmon,Grizzlymon,Reckless,Reckless
+Bearmon,Gaogamon,Reckless,Zealous
+Bearmon,Mojyamon,Reckless,Tolerant
+Bearmon,Leomon,Reckless,Zealous
+Penmon,Peckmon,Daring,Friendly
+Penmon,Buraimon,Daring,Reckless
+Penmon,Kiwimon,Daring,Strategic
+Penmon,Aquilamon,Daring,Sociable
+Monodramon,Strikedramon,Reckless,Reckless
+Monodramon,Raptordramon,Reckless,Friendly
+Monodramon,Deltamon,Reckless,Friendly
+Monodramon,Cyclonemon,Reckless,Daring
+Monodramon,Kurisarimon,Reckless,Sly
+Ryudamon,Reppamon,Zealous,Strategic
+Ryudamon,Coelamon,Zealous,Opportunistic
+Ryudamon,Ginryumon,Zealous,Zealous
+Ryudamon,Greymon,Zealous,Daring
+Ryudamon,Monochromon,Zealous,Zealous
+Lucemon,Lucemon CM,Enlightened,Enlightened
+Elecmon,Aegiomon,Friendly,Friendly
+Elecmon,Seadramon,Friendly,Strategic
+Elecmon,Unimon,Friendly,Strategic
+Elecmon,Kuwagamon,Friendly,Zealous
+Elecmon,Gekomon,Friendly,Sly
+Gaomon,Strikedramon,Zealous,Reckless
+Gaomon,Gaogamon,Zealous,Zealous
+Gaomon,Leomon,Zealous,Zealous
+Gaomon,Nanimon,Zealous,Reckless
+Gaomon,Turuiemon,Zealous,Strategic
+Crabmon,Gawappamon,Opportunistic,Friendly
+Crabmon,Octomon,Opportunistic,Daring
+Crabmon,Shellmon,Opportunistic,Daring
+Crabmon,Raremon,Opportunistic,Reckless
+Crabmon,Snimon,Opportunistic,Sociable
+Crabmon,Coelamon,Opportunistic,Opportunistic
+Gabumon,Garurumon,Sociable,Friendly
+Gabumon,Ikkakumon,Sociable,Reckless
+Gabumon,Drimogemon,Sociable,Zealous
+Gabumon,Kyubimon,Sociable,Enlightened
+Gabumon,Geremon,Sociable,Reckless
+Gabumon,Gabumon (Bond of Friendship),Sociable,Compassionate
+Kamemon,Gawappamon,Friendly,Friendly
+Kamemon,Octomon,Friendly,Daring
+Kamemon,Shellmon,Friendly,Daring
+Kamemon,ShellNumemon,Friendly,Sociable
+Kamemon,Dinohyumon,Friendly,Reckless
+Kamemon,Sorcermon,Friendly,Strategic
+Kokuwamon,Centarumon,Zealous,Friendly
+Kokuwamon,Kuwagamon,Zealous,Zealous
+Kokuwamon,Clockmon,Zealous,Sociable
+Kokuwamon,Waspmon,Zealous,Opportunistic
+Kokuwamon,Mekanorimon,Zealous,Tolerant
+Gotsumon,Starmon,Friendly,Sociable
+Gotsumon,Guardromon,Friendly,Devoted
+Gotsumon,Golemon,Friendly,Friendly
+Gotsumon,Monochromon,Friendly,Zealous
+Gotsumon,Icemon,Friendly,Sociable
+Gotsumon,MudFrigimon,Friendly,Friendly
+Kotemon,Turuiemon,Opportunistic,Strategic
+Kotemon,Musyamon,Opportunistic,Reckless
+Kotemon,Deputymon,Opportunistic,Friendly
+Kotemon,Dinohyumon,Opportunistic,Reckless
+Kotemon,Coredramon (Blue),Opportunistic,Daring
+Shoutmon,OmniShoutmon,Daring,Daring
+Shoutmon,ZubaEagermon,Daring,Zealous
+Shoutmon,Gargomon,Daring,Tolerant
+Shoutmon,Guardromon (Gold),Daring,Sociable
+Dracomon,Coredramon (Green),Reckless,Reckless
+Dracomon,Coredramon (Blue),Reckless,Daring
+Dracomon,Deltamon,Reckless,Friendly
+Dracomon,Veedramon,Reckless,Zealous
+Dracomon,Seadramon,Reckless,Strategic
+Dracomon,Tyrannomon,Reckless,Zealous
+Dorumon,Raptordramon,Reckless,Friendly
+Dorumon,Airdramon,Reckless,Reckless
+Dorumon,Sangloupmon,Reckless,Zealous
+Dorumon,ExVeemon,Reckless,Zealous
+Dorumon,Drimogemon,Reckless,Zealous
+Dorumon,Dorugamon,Reckless,Reckless
+Patamon,Angemon,Enlightened,Enlightened
+Patamon,Pegasusmon,Enlightened,Enlightened
+Patamon,Unimon,Enlightened,Strategic
+Patamon,Centarumon,Enlightened,Friendly
+Huckmon,Gatomon,Friendly,Tolerant
+Huckmon,GeoGreymon,Friendly,Friendly
+Huckmon,Growlmon,Friendly,Daring
+Huckmon,BaoHuckmon,Friendly,Friendly
+Huckmon,Greymon,Friendly,Daring
+Palmon,Mojyamon,Sociable,Tolerant
+Palmon,Vegiemon,Sociable,Overprotective
+Palmon,Togemon,Sociable,Sociable
+Palmon,Woodmon,Sociable,Friendly
+Palmon,PlatinumSukamon,Sociable,Sociable
+Palmon,Kurisarimon,Sociable,Sly
+Floramon,Vegiemon,Strategic,Overprotective
+Floramon,Togemon,Strategic,Sociable
+Floramon,Woodmon,Strategic,Friendly
+Floramon,Sunflowmon,Strategic,Sociable
+Floramon,Kiwimon,Strategic,Strategic
+Muchomon,Airdramon,Devoted,Reckless
+Muchomon,Peckmon,Devoted,Friendly
+Muchomon,Birdramon,Devoted,Tolerant
+Muchomon,Fugamon,Devoted,Sociable
+Lalamon,Sunflowmon,Sociable,Sociable
+Lalamon,Togemon,Sociable,Sociable
+Lalamon,Deputymon,Sociable,Friendly
+Lalamon,MudFrigimon,Sociable,Friendly
+Lalamon,Turuiemon,Sociable,Strategic
+Lunamon,Lekismon,Enlightened,Enlightened
+Lunamon,Garurumon,Enlightened,Friendly
+Lunamon,Frigimon,Enlightened,Friendly
+Lunamon,Hyogamon,Enlightened,Friendly
+Lunamon,Sorcermon,Enlightened,Strategic
+Lunamon,Icemon,Enlightened,Sociable
+Renamon,Lekismon,Enlightened,Enlightened
+Renamon,Sunflowmon,Enlightened,Sociable
+Renamon,Reppamon,Enlightened,Strategic
+Renamon,Kyubimon,Enlightened,Enlightened
+Lopmon,Grizzlymon,Strategic,Reckless
+Lopmon,Minotarumon,Strategic,Opportunistic
+Lopmon,Leomon,Strategic,Zealous
+Lopmon,Turuiemon,Strategic,Strategic
+Lopmon,Wendigomon,Strategic,Strategic
+Lopmon,MudFrigimon,Strategic,Friendly
+Impmon,Bakemon,Sly,Strategic
+Impmon,Wizardmon,Sly,Enlightened
+Impmon,Clockmon,Sly,Sociable
+Impmon,Sangloupmon,Sly,Zealous
+Impmon,Devimon,Sly,Enlightened
+Impmon,Witchmon,Sly,Sly
+Otamamon,Seadramon,Sly,Strategic
+Otamamon,Numemon,Sly,Reckless
+Otamamon,Gekomon,Sly,Sly
+Otamamon,ShellNumemon,Sly,Sociable
+Otamamon,PlatinumSukamon,Sly,Sociable
+Gazimon,Sangloupmon,Daring,Zealous
+Gazimon,BlackGatomon,Daring,Enlightened
+Gazimon,Gaogamon,Daring,Zealous
+Gazimon,BaoHuckmon,Daring,Friendly
+Gazimon,Dobermon,Daring,Sociable
+Gazimon,Dorugamon,Daring,Reckless
+Gizamon,Cyclonemon,Daring,Daring
+Gizamon,Flymon,Daring,Opportunistic
+Gizamon,ZubaEagermon,Daring,Zealous
+Gizamon,Ankylomon,Daring,Overprotective
+Gizamon,Geremon,Daring,Reckless
+Gizamon,Lanamon,Daring,Enlightened
+Guilmon,GeoGreymon,Daring,Friendly
+Guilmon,Growlmon,Daring,Daring
+Guilmon,ExVeemon,Daring,Zealous
+Guilmon,Tyrannomon,Daring,Zealous
+Guilmon,Greymon (Blue),Daring,Reckless
+Goblimon,Golemon,Daring,Friendly
+Goblimon,Wendigomon,Daring,Strategic
+Goblimon,Deltamon,Daring,Friendly
+Goblimon,Tuskmon,Daring,Zealous
+Goblimon,Ogremon,Daring,Daring
+Shamamon,Minotarumon,Sociable,Opportunistic
+Shamamon,Musyamon,Sociable,Reckless
+Shamamon,Fugamon,Sociable,Sociable
+Shamamon,Witchmon,Sociable,Sly
+Syakomon,Coelamon,Daring,Opportunistic
+Syakomon,Shellmon,Daring,Daring
+Syakomon,ShellNumemon,Daring,Sociable
+Syakomon,Octomon,Daring,Daring
+Syakomon,Raremon,Daring,Reckless
+SnowGoblimon,Gatomon,Friendly,Tolerant
+SnowGoblimon,Monochromon,Friendly,Zealous
+SnowGoblimon,Frigimon,Friendly,Friendly
+SnowGoblimon,Hyogamon,Friendly,Friendly
+SnowGoblimon,IceDevimon,Friendly,Enlightened
+SnowGoblimon,Icemon,Friendly,Sociable
+Chuumon,BlackGatomon,Sociable,Enlightened
+Chuumon,Sukamon,Sociable,Sociable
+Chuumon,Gatomon,Sociable,Tolerant
+Chuumon,Gekomon,Sociable,Sly
+Chuumon,Geremon,Sociable,Reckless
+Chuumon,PlatinumSukamon,Sociable,Sociable
+Dracmon,Sangloupmon,Reckless,Zealous
+Dracmon,Sukamon,Reckless,Sociable
+Dracmon,Wizardmon,Reckless,Enlightened
+Dracmon,Starmon,Reckless,Sociable
+Hagurumon,Clockmon,Sociable,Sociable
+Hagurumon,Mekanorimon,Sociable,Tolerant
+Hagurumon,Tankmon,Sociable,Friendly
+Hagurumon,Guardromon,Sociable,Devoted
+Hagurumon,Blimpmon,Sociable,Sociable
+DemiDevimon,Bakemon,Enlightened,Strategic
+DemiDevimon,IceDevimon,Enlightened,Enlightened
+DemiDevimon,Devimon,Enlightened,Enlightened
+DemiDevimon,Ogremon,Enlightened,Daring
+DemiDevimon,Greymon (Blue),Enlightened,Reckless
+FunBeemon,Waspmon,Opportunistic,Opportunistic
+FunBeemon,Flymon,Opportunistic,Opportunistic
+FunBeemon,Dokugumon,Opportunistic,Friendly
+FunBeemon,Stingmon,Opportunistic,Tolerant
+FunBeemon,GoldNumemon,Opportunistic,Sociable
+FunBeemon,Kabuterimon,Opportunistic,Sly
+Betamon,Seadramon,Strategic,Strategic
+Betamon,Coelamon,Strategic,Opportunistic
+Betamon,Devimon,Strategic,Enlightened
+Betamon,Numemon,Strategic,Reckless
+Betamon,Vegiemon,Strategic,Overprotective
+Betamon,Tuskmon,Strategic,Zealous
+Mushroomon,Sukamon,Friendly,Sociable
+Mushroomon,Nanimon,Friendly,Reckless
+Mushroomon,Woodmon,Friendly,Friendly
+Mushroomon,Flymon,Friendly,Opportunistic
+Armadillomon,Digmon,Overprotective,Opportunistic
+Armadillomon,Submarimon,Overprotective,Overprotective
+Armadillomon,Golemon,Overprotective,Friendly
+Armadillomon,Ankylomon,Overprotective,Overprotective
+Veemon,ExVeemon,Zealous,Zealous
+Veemon,Veedramon,Zealous,Zealous
+Veemon,Lighdramon,Zealous,Sociable
+Veemon,Magnamon,Zealous,Zealous
+Veemon,Flamedramon,Zealous,Zealous
+Hawkmon,Firamon,Sociable,Daring
+Hawkmon,Halsemon,Sociable,Strategic
+Hawkmon,Shurimon,Sociable,Sociable
+Hawkmon,Aquilamon,Sociable,Sociable
+Wormmon,Stingmon,Tolerant,Tolerant
+Wormmon,Dokugumon,Tolerant,Friendly
+Wormmon,Snimon,Tolerant,Sociable
+Keramon,Octomon,Sly,Daring
+Keramon,Mekanorimon,Sly,Tolerant
+Keramon,Dokugumon,Sly,Friendly
+Keramon,Wendigomon,Sly,Strategic
+Keramon,Kurisarimon,Sly,Sly
+Aegiomon,Aegiochusmon,Friendly,Friendly
+Aegiomon,Aegiochusmon: Dark,Friendly,Reckless
+Aegiomon,Aegiochusmon: Holy,Friendly,Friendly
+Aegiomon,Aegiochusmon: Blue,Friendly,Sociable
+Aegiomon,Aegiochusmon: Green,Friendly,Friendly
+Ikkakumon,Whamon,Reckless,Strategic
+Ikkakumon,MegaSeadramon,Reckless,Strategic
+Ikkakumon,Zudomon,Reckless,Reckless
+Ikkakumon,SkullSeadramon,Reckless,Strategic
+Airdramon,Hisyaryumon,Reckless,Zealous
+Airdramon,Megadramon,Reckless,Reckless
+Airdramon,AeroVeedramon,Reckless,Zealous
+Airdramon,Gigadramon,Reckless,Reckless
+Angemon,HippoGryphonmon,Enlightened,Strategic
+Angemon,MagnaAngemon,Enlightened,Enlightened
+Angemon,Sirenmon,Enlightened,Strategic
+Angemon,Shakkoumon,Enlightened,Overprotective
+Kabuterimon,Lilamon,Sly,Sociable
+Kabuterimon,MegaKabuterimon,Sly,Sly
+Kabuterimon,CannonBeemon,Sly,Opportunistic
+Kabuterimon,Kimeramon,Sly,Friendly
+Gargomon,CatchMamemon,Tolerant,Opportunistic
+Gargomon,MachGaogamon,Tolerant,Zealous
+Gargomon,Rapidmon,Tolerant,Tolerant
+Garurumon,WereGarurumon,Friendly,Friendly
+Garurumon,BlueMeramon,Friendly,Zealous
+Garurumon,Taomon,Friendly,Enlightened
+Garurumon,Kimeramon,Friendly,Friendly
+Ginryumon,Hisyaryumon,Zealous,Zealous
+Ginryumon,SkullGreymon,Zealous,Reckless
+Ginryumon,Butenmon,Zealous,Reckless
+Grizzlymon,WereGarurumon,Reckless,Friendly
+Grizzlymon,GrapLeomon,Reckless,Zealous
+Grizzlymon,GreatGrizzlymon,Reckless,Reckless
+Greymon,MetalGreymon,Daring,Daring
+Greymon,Megadramon,Daring,Reckless
+Greymon,SkullGreymon,Daring,Reckless
+Greymon,Kimeramon,Daring,Friendly
+Coredramon (Blue),Wingdramon,Daring,Daring
+Coredramon (Blue),AeroVeedramon,Daring,Zealous
+Coredramon (Blue),Gigadramon,Daring,Reckless
+GeoGreymon,RizeGreymon,Friendly,Friendly
+GeoGreymon,MetalTyrannomon,Friendly,Zealous
+GeoGreymon,Cyberdramon,Friendly,Reckless
+Strikedramon,Cyberdramon,Reckless,Reckless
+Strikedramon,SaviorHuckmon,Reckless,Friendly
+Strikedramon,Locomon,Reckless,Sociable
+Snimon,Okuwamon,Sociable,Zealous
+Snimon,Phantomon,Sociable,Strategic
+Snimon,Arukenimon,Sociable,Friendly
+Snimon,JewelBeemon,Sociable,Zealous
+ZubaEagermon,Grademon,Zealous,Friendly
+ZubaEagermon,WarGrowlmon,Zealous,Daring
+ZubaEagermon,Duramon,Zealous,Zealous
+ZubaEagermon,Knightmon,Zealous,Zealous
+Sorcermon,MagnaAngemon,Strategic,Enlightened
+Sorcermon,Piximon,Strategic,Tolerant
+Sorcermon,Wisemon,Strategic,Enlightened
+Gatomon,Nefertimon,Tolerant,Enlightened
+Gatomon,Angewomon,Tolerant,Tolerant
+Gatomon,Silphymon,Tolerant,Tolerant
+Dobermon,Matadormon,Sociable,Zealous
+Dobermon,DarkSuperStarmon,Sociable,Friendly
+Dobermon,Cerberusmon,Sociable,Sociable
+Dobermon,Mummymon,Sociable,Reckless
+Birdramon,Flaremon,Tolerant,Daring
+Birdramon,Garudamon,Tolerant,Tolerant
+Birdramon,SkullMeramon,Tolerant,Zealous
+Birdramon,Parrotmon,Tolerant,Reckless
+Firamon,Flaremon,Daring,Daring
+Firamon,SaviorHuckmon,Daring,Friendly
+Firamon,Mistymon,Daring,Enlightened
+Veedramon,Wingdramon,Zealous,Daring
+Veedramon,AeroVeedramon,Zealous,Zealous
+Veedramon,Cyberdramon,Zealous,Reckless
+Veedramon,MetalGreymon (Blue),Zealous,Reckless
+Buraimon,Butenmon,Reckless,Reckless
+Buraimon,Duramon,Reckless,Zealous
+Buraimon,Garudamon,Reckless,Tolerant
+Peckmon,Chirinmon,Friendly,Strategic
+Peckmon,Myotismon,Friendly,Enlightened
+Peckmon,Crowmon,Friendly,Sociable
+Mojyamon,Zudomon,Tolerant,Reckless
+Mojyamon,Piximon,Tolerant,Tolerant
+Mojyamon,Mistymon,Tolerant,Enlightened
+Mojyamon,Mammothmon,Tolerant,Zealous
+Frigimon,Crescemon,Friendly,Enlightened
+Frigimon,Angewomon,Friendly,Tolerant
+Frigimon,IceLeomon,Friendly,Devoted
+Frigimon,Meteormon,Friendly,Sociable
+Frigimon,Mammothmon,Friendly,Zealous
+Unimon,HippoGryphonmon,Strategic,Strategic
+Unimon,MagnaAngemon,Strategic,Enlightened
+Unimon,Chirinmon,Strategic,Strategic
+Raptordramon,Grademon,Friendly,Friendly
+Raptordramon,Gigadramon,Friendly,Reckless
+Raptordramon,Tankdramon,Friendly,Friendly
+Deputymon,Pandamon,Friendly,Sociable
+Deputymon,SuperStarmon,Friendly,Sociable
+Deputymon,Wisemon,Friendly,Enlightened
+Leomon,Flaremon,Zealous,Daring
+Leomon,GrapLeomon,Zealous,Zealous
+Leomon,IceLeomon,Zealous,Devoted
+Leomon,LoaderLeomon,Zealous,Daring
+Reppamon,Chirinmon,Strategic,Strategic
+Reppamon,MegaSeadramon,Strategic,Strategic
+Reppamon,Angewomon,Strategic,Tolerant
+Reppamon,DoruGreymon,Strategic,Reckless
+Icemon,Crescemon,Sociable,Enlightened
+Icemon,Meteormon,Sociable,Sociable
+Icemon,IceLeomon,Sociable,Devoted
+Wizardmon,Datamon,Enlightened,Strategic
+Wizardmon,Mistymon,Enlightened,Enlightened
+Wizardmon,Wisemon,Enlightened,Enlightened
+Witchmon,LadyDevimon,Sly,Enlightened
+Witchmon,Angewomon,Sly,Tolerant
+Witchmon,Lillymon,Sly,Sociable
+Gaogamon,MachGaogamon,Zealous,Zealous
+Gaogamon,SaviorHuckmon,Zealous,Friendly
+Gaogamon,DarkSuperStarmon,Zealous,Friendly
+Gawappamon,Shaujinmon,Friendly,Friendly
+Gawappamon,Divermon,Friendly,Daring
+Gawappamon,ShogunGekomon,Friendly,Sly
+Kiwimon,Lilamon,Strategic,Sociable
+Kiwimon,Sirenmon,Strategic,Strategic
+Kiwimon,Deramon,Strategic,Strategic
+Kiwimon,Cherrymon,Strategic,Friendly
+Kyubimon,BlueMeramon,Enlightened,Zealous
+Kyubimon,Cerberusmon,Enlightened,Sociable
+Kyubimon,Taomon,Enlightened,Enlightened
+Kyubimon,Enbarrmon,Enlightened,Sly
+Clockmon,ExTyrannomon,Sociable,Daring
+Clockmon,Andromon,Sociable,Devoted
+Clockmon,Zudomon,Sociable,Reckless
+Clockmon,Knightmon,Sociable,Zealous
+Centarumon,Andromon,Friendly,Devoted
+Centarumon,Datamon,Friendly,Strategic
+Centarumon,Rapidmon,Friendly,Tolerant
+Sunflowmon,Lilamon,Sociable,Sociable
+Sunflowmon,Lillymon,Sociable,Sociable
+Sunflowmon,Deramon,Sociable,Strategic
+Sunflowmon,Pumpkinmon,Sociable,Sly
+Seadramon,Whamon,Strategic,Strategic
+Seadramon,MegaSeadramon,Strategic,Strategic
+Seadramon,WaruSeadramon,Strategic,Sly
+Seadramon,Hisyaryumon,Strategic,Zealous
+Seadramon,Sharkmon,Strategic,Reckless
+Seadramon,SkullSeadramon,Strategic,Strategic
+Coelamon,WaruSeadramon,Opportunistic,Sly
+Coelamon,MetalTyrannomon,Opportunistic,Zealous
+Coelamon,Scorpiomon,Opportunistic,Opportunistic
+Coelamon,Divermon,Opportunistic,Daring
+Coelamon,SkullSeadramon,Opportunistic,Strategic
+Shellmon,Whamon,Daring,Strategic
+Shellmon,Piximon,Daring,Tolerant
+Shellmon,Scorpiomon,Daring,Opportunistic
+Starmon,Volcanomon,Sociable,Friendly
+Starmon,SuperStarmon,Sociable,Sociable
+Starmon,DarkSuperStarmon,Sociable,Friendly
+Starmon,Mamemon,Sociable,Daring
+Tankmon,BigMamemon,Friendly,Sly
+Tankmon,Locomon,Friendly,Sociable
+Tankmon,Tankdramon,Friendly,Friendly
+MudFrigimon,Deramon,Friendly,Strategic
+MudFrigimon,Garbagemon,Friendly,Sociable
+MudFrigimon,Antylamon,Friendly,Strategic
+Dinohyumon,Shaujinmon,Reckless,Friendly
+Dinohyumon,Grademon,Reckless,Friendly
+Dinohyumon,Knightmon,Reckless,Zealous
+Tyrannomon,ExTyrannomon,Zealous,Daring
+Tyrannomon,Groundramon,Zealous,Reckless
+Tyrannomon,MetalGreymon,Zealous,Daring
+Tyrannomon,MetalTyrannomon,Zealous,Zealous
+Turuiemon,Matadormon,Strategic,Zealous
+Turuiemon,MachGaogamon,Strategic,Zealous
+Turuiemon,Antylamon,Strategic,Strategic
+Togemon,Lillymon,Sociable,Sociable
+Togemon,Cherrymon,Sociable,Friendly
+Togemon,Pumpkinmon,Sociable,Sly
+Drimogemon,Triceramon,Zealous,Zealous
+Drimogemon,LoaderLeomon,Zealous,Daring
+Drimogemon,Brachiomon,Zealous,Devoted
+Dorugamon,RizeGreymon,Reckless,Friendly
+Dorugamon,DoruGreymon,Reckless,Reckless
+Dorugamon,GreatGrizzlymon,Reckless,Reckless
+Dorugamon,MetalGreymon (Blue),Reckless,Reckless
+BaoHuckmon,RizeGreymon,Friendly,Friendly
+BaoHuckmon,SaviorHuckmon,Friendly,Friendly
+BaoHuckmon,LoaderLeomon,Friendly,Daring
+Blimpmon,Locomon,Sociable,Sociable
+Blimpmon,MetalMamemon,Sociable,Daring
+Blimpmon,MasterBlimpmon,Sociable,Sociable
+Meramon,BigMamemon,Zealous,Sly
+Meramon,BlueMeramon,Zealous,Zealous
+Meramon,SkullMeramon,Zealous,Zealous
+Monochromon,Triceramon,Zealous,Zealous
+Monochromon,Cerberusmon,Zealous,Sociable
+Monochromon,Mammothmon,Zealous,Zealous
+Lekismon,Crescemon,Enlightened,Enlightened
+Lekismon,WereGarurumon,Enlightened,Friendly
+Lekismon,GrapLeomon,Enlightened,Zealous
+IceDevimon,Crescemon,Enlightened,Enlightened
+IceDevimon,LadyDevimon,Enlightened,Enlightened
+IceDevimon,IceLeomon,Enlightened,Devoted
+IceDevimon,Enbarrmon,Enlightened,Sly
+Wendigomon,Arukenimon,Strategic,Friendly
+Wendigomon,SkullMeramon,Strategic,Zealous
+Wendigomon,Antylamon,Strategic,Strategic
+Woodmon,Cherrymon,Friendly,Friendly
+Woodmon,Taomon,Friendly,Enlightened
+Woodmon,Pumpkinmon,Friendly,Sly
+Ogremon,SkullSatamon,Daring,Enlightened
+Ogremon,Mummymon,Daring,Reckless
+Ogremon,Digitamamon,Daring,Reckless
+Octomon,Dragomon,Daring,Overprotective
+Octomon,Digitamamon,Daring,Reckless
+Octomon,Divermon,Daring,Daring
+Guardromon,CatchMamemon,Devoted,Opportunistic
+Guardromon,Locomon,Devoted,Sociable
+Guardromon,Andromon,Devoted,Devoted
+ShellNumemon,Orochimon,Sociable,Daring
+ShellNumemon,WaruSeadramon,Sociable,Sly
+ShellNumemon,BlackKingNumemon,Sociable,Sociable
+ShellNumemon,Pandamon,Sociable,Sociable
+Growlmon,WarGrowlmon,Daring,Daring
+Growlmon,Groundramon,Daring,Reckless
+Growlmon,DoruGreymon,Daring,Reckless
+Kuwagamon,Cherrymon,Zealous,Friendly
+Kuwagamon,Okuwamon,Zealous,Zealous
+Kuwagamon,Scorpiomon,Zealous,Opportunistic
+Kuwagamon,Kimeramon,Zealous,Friendly
+Gekomon,Sirenmon,Sly,Strategic
+Gekomon,ShogunGekomon,Sly,Sly
+Gekomon,Divermon,Sly,Daring
+Geremon,CatchMamemon,Reckless,Opportunistic
+Geremon,SuperStarmon,Reckless,Sociable
+Geremon,Monzaemon,Reckless,Daring
+Coredramon (Green),WarGrowlmon,Reckless,Daring
+Coredramon (Green),Groundramon,Reckless,Reckless
+Coredramon (Green),SkullGreymon,Reckless,Reckless
+GoldNumemon,WaruSeadramon,Sociable,Sly
+GoldNumemon,Vademon,Sociable,Overprotective
+GoldNumemon,BlackKingNumemon,Sociable,Sociable
+Golemon,Volcanomon,Friendly,Friendly
+Golemon,Mammothmon,Friendly,Zealous
+Golemon,Meteormon,Friendly,Sociable
+Cyclonemon,Grademon,Daring,Friendly
+Cyclonemon,Cyberdramon,Daring,Reckless
+Cyclonemon,Brachiomon,Daring,Devoted
+Sangloupmon,Matadormon,Zealous,Zealous
+Sangloupmon,Myotismon,Zealous,Enlightened
+Sangloupmon,Astamon,Zealous,Zealous
+Sangloupmon,WereGarurumon (Black),Zealous,Friendly
+Sukamon,Monzaemon,Sociable,Daring
+Sukamon,Etemon,Sociable,Opportunistic
+Sukamon,Garbagemon,Sociable,Sociable
+Sukamon,Mamemon,Sociable,Daring
+Tuskmon,Triceramon,Zealous,Zealous
+Tuskmon,Groundramon,Zealous,Reckless
+Tuskmon,Digitamamon,Zealous,Reckless
+Devimon,Myotismon,Enlightened,Enlightened
+Devimon,LadyDevimon,Enlightened,Enlightened
+Devimon,SkullSatamon,Enlightened,Enlightened
+Devimon,Astamon,Enlightened,Zealous
+Devimon,Infermon,Enlightened,Sly
+Deltamon,Orochimon,Friendly,Daring
+Deltamon,Kimeramon,Friendly,Friendly
+Deltamon,SkullBaluchimon,Friendly,Sociable
+Deltamon,MetalGreymon,Friendly,Daring
+Deltamon,Sharkmon,Friendly,Reckless
+Dokugumon,Arukenimon,Friendly,Friendly
+Dokugumon,Mummymon,Friendly,Reckless
+Dokugumon,MegaKabuterimon,Friendly,Sly
+Dokugumon,Infermon,Friendly,Sly
+Nanimon,Volcanomon,Reckless,Friendly
+Nanimon,SuperStarmon,Reckless,Sociable
+Nanimon,Etemon,Reckless,Opportunistic
+Nanimon,Mamemon,Reckless,Daring
+Numemon,Monzaemon,Reckless,Daring
+Numemon,DarkSuperStarmon,Reckless,Friendly
+Numemon,Etemon,Reckless,Opportunistic
+Bakemon,Myotismon,Strategic,Enlightened
+Bakemon,BlueMeramon,Strategic,Zealous
+Bakemon,Phantomon,Strategic,Strategic
+Bakemon,Enbarrmon,Strategic,Sly
+Hyogamon,Zudomon,Friendly,Reckless
+Hyogamon,Phantomon,Friendly,Strategic
+Hyogamon,IceLeomon,Friendly,Devoted
+Fugamon,Volcanomon,Sociable,Friendly
+Fugamon,SkullSatamon,Sociable,Enlightened
+Fugamon,Garudamon,Sociable,Tolerant
+Flymon,Megadramon,Opportunistic,Reckless
+Flymon,MegaKabuterimon,Opportunistic,Sly
+Flymon,Okuwamon,Opportunistic,Zealous
+Flymon,JewelBeemon,Opportunistic,Zealous
+PlatinumSukamon,Vademon,Sociable,Overprotective
+PlatinumSukamon,Mamemon,Sociable,Daring
+PlatinumSukamon,MetalMamemon,Sociable,Daring
+BlackGatomon,Pandamon,Enlightened,Sociable
+BlackGatomon,LadyDevimon,Enlightened,Enlightened
+BlackGatomon,SkullBaluchimon,Enlightened,Sociable
+BlackGatomon,WereGarurumon (Black),Enlightened,Friendly
+Vegiemon,ShogunGekomon,Overprotective,Sly
+Vegiemon,Garbagemon,Overprotective,Sociable
+Vegiemon,Vademon,Overprotective,Overprotective
+Minotarumon,Triceramon,Opportunistic,Zealous
+Minotarumon,Etemon,Opportunistic,Opportunistic
+Minotarumon,GrapLeomon,Opportunistic,Zealous
+Musyamon,Grademon,Reckless,Friendly
+Musyamon,Butenmon,Reckless,Reckless
+Musyamon,Hisyaryumon,Reckless,Zealous
+Mekanorimon,BigMamemon,Tolerant,Sly
+Mekanorimon,Megadramon,Tolerant,Reckless
+Mekanorimon,Datamon,Tolerant,Strategic
+Raremon,Dragomon,Reckless,Overprotective
+Raremon,BlackKingNumemon,Reckless,Sociable
+Raremon,ShogunGekomon,Reckless,Sly
+Raremon,ExTyrannomon,Reckless,Daring
+Raremon,SkullBaluchimon,Reckless,Sociable
+Waspmon,Rapidmon,Opportunistic,Tolerant
+Waspmon,CannonBeemon,Opportunistic,Opportunistic
+Waspmon,Tankdramon,Opportunistic,Friendly
+Aquilamon,Garudamon,Sociable,Tolerant
+Aquilamon,Parrotmon,Sociable,Reckless
+Aquilamon,Silphymon,Sociable,Tolerant
+Aquilamon,Crowmon,Sociable,Sociable
+Ankylomon,Shakkoumon,Overprotective,Overprotective
+Ankylomon,Meteormon,Overprotective,Sociable
+Ankylomon,Brachiomon,Overprotective,Devoted
+ExVeemon,Dinobeemon,Zealous,Tolerant
+ExVeemon,RizeGreymon,Zealous,Friendly
+ExVeemon,Paildramon,Zealous,Zealous
+Guardromon (Gold),Duramon,Sociable,Zealous
+Guardromon (Gold),CannonBeemon,Sociable,Opportunistic
+Guardromon (Gold),MasterBlimpmon,Sociable,Sociable
+Stingmon,Okuwamon,Tolerant,Zealous
+Stingmon,JewelBeemon,Tolerant,Zealous
+Stingmon,Dinobeemon,Tolerant,Tolerant
+Stingmon,Paildramon,Tolerant,Zealous
+Kurisarimon,Arukenimon,Sly,Friendly
+Kurisarimon,Orochimon,Sly,Daring
+Kurisarimon,Dragomon,Sly,Overprotective
+Kurisarimon,Infermon,Sly,Sly
+Agunimon,Aldamon,Zealous,Zealous
+Agunimon,BurningGreymon,Zealous,Zealous
+Lobomon,Beowolfmon,Friendly,Friendly
+Lobomon,KendoGarurumon,Friendly,Friendly
+Lanamon,Calmaramon,Enlightened,Enlightened
+BurningGreymon,Agunimon,Zealous,Zealous
+Calmaramon,Lanamon,Enlightened,Enlightened
+KendoGarurumon,Beowolfmon,Friendly,Friendly
+KendoGarurumon,Lobomon,Friendly,Friendly
+Aegiochusmon,Jupitermon,Friendly,Friendly
+Aegiochusmon: Green,Jupitermon,Friendly,Friendly
+Aegiochusmon: Dark,Chronomon DM,Reckless,Reckless
+Aegiochusmon: Blue,Jupitermon,Sociable,Friendly
+Aegiochusmon: Holy,Jupitermon,Friendly,Friendly
+MegaKabuterimon,TyrantKabuterimon,Sly,Reckless
+MegaKabuterimon,HerculesKabuterimon,Sly,Sly
+Andromon,HiAndromon,Devoted,Devoted
+Andromon,Boltmon,Devoted,Zealous
+Andromon,Craniamon,Devoted,Devoted
+Wingdramon,ShineGreymon,Daring,Friendly
+Wingdramon,Varodurumon,Daring,Sociable
+Wingdramon,Slayerdramon,Daring,Daring
+AeroVeedramon,Goldramon,Zealous,Enlightened
+AeroVeedramon,Slayerdramon,Zealous,Daring
+AeroVeedramon,UlforceVeedramon,Zealous,Zealous
+ExTyrannomon,RustTyrannomon,Daring,Zealous
+ExTyrannomon,Belphemon SM,Daring,Zealous
+ExTyrannomon,Cherubimon (Good),Daring,Strategic
+Angewomon,Junomon,Tolerant,Strategic
+Angewomon,Ophanimon,Tolerant,Tolerant
+Angewomon,Magnadramon,Tolerant,Tolerant
+Angewomon,Mastemon,Tolerant,Tolerant
+Garudamon,Gryphonmon,Tolerant,Strategic
+Garudamon,Phoenixmon,Tolerant,Tolerant
+Garudamon,Jesmon,Tolerant,Friendly
+GrapLeomon,BanchoLeomon,Zealous,Daring
+GrapLeomon,Marsmon,Zealous,Zealous
+GrapLeomon,SaberLeomon,Zealous,Zealous
+GrapLeomon,Leopardmon,Zealous,Zealous
+Grademon,Alphamon,Friendly,Friendly
+Grademon,Durandamon,Friendly,Zealous
+Grademon,Dynasmon,Friendly,Enlightened
+GreatGrizzlymon,Callismon,Reckless,Reckless
+GreatGrizzlymon,Cherubimon (Black),Reckless,Strategic
+Cerberusmon,Plutomon,Sociable,Daring
+Cerberusmon,Cerberusmon WM,Sociable,Sociable
+Cerberusmon,SaberLeomon,Sociable,Zealous
+Cerberusmon,MetalGarurumon (Black),Sociable,Friendly
+Cerberusmon WM,Plutomon,Sociable,Daring
+Cerberusmon WM,Cerberusmon,Sociable,Sociable
+Cerberusmon WM,SaberLeomon,Sociable,Zealous
+Cerberusmon WM,MetalGarurumon (Black),Sociable,Friendly
+Cyberdramon,UlforceVeedramon,Reckless,Zealous
+Cyberdramon,Justimon,Reckless,Reckless
+JewelBeemon,HerculesKabuterimon,Zealous,Sly
+JewelBeemon,TigerVespamon,Zealous,Opportunistic
+Zudomon,Vikemon,Reckless,Reckless
+Zudomon,Plesiomon,Reckless,Reckless
+Chirinmon,Kentaurosmon,Strategic,Strategic
+Chirinmon,Eaglemon,Strategic,Enlightened
+Chirinmon,Valkyrimon,Strategic,Tolerant
+Duramon,WarGreymon,Zealous,Daring
+Duramon,Gallantmon,Zealous,Daring
+Duramon,Durandamon,Zealous,Zealous
+Parrotmon,Eaglemon,Reckless,Enlightened
+Parrotmon,Phoenixmon,Reckless,Tolerant
+IceLeomon,MirageGaogamon,Devoted,Zealous
+IceLeomon,SaberLeomon,Devoted,Zealous
+Hisyaryumon,Ouryumon,Zealous,Zealous
+Hisyaryumon,Gaiomon,Zealous,Reckless
+Butenmon,Chronomon HM,Reckless,Tolerant
+Butenmon,Chronomon DM,Reckless,Reckless
+Butenmon,Gryphonmon,Reckless,Strategic
+Butenmon,Gaiomon,Reckless,Reckless
+Flaremon,Apollomon,Daring,Daring
+Flaremon,Seraphimon,Daring,Enlightened
+Flaremon,BlackWarGreymon,Daring,Reckless
+Whamon,Leviamon,Strategic,Strategic
+Whamon,Neptunemon,Strategic,Daring
+Whamon,Plesiomon,Strategic,Reckless
+Whamon,MarineAngemon,Strategic,Tolerant
+MagnaAngemon,Goldramon,Enlightened,Enlightened
+MagnaAngemon,Seraphimon,Enlightened,Enlightened
+MagnaAngemon,ClavisAngemon,Enlightened,Devoted
+MagnaAngemon,SlashAngemon,Enlightened,Reckless
+Mammothmon,Vikemon,Zealous,Reckless
+Mammothmon,SkullMammothmon,Zealous,Zealous
+MetalGreymon,WarGreymon,Daring,Daring
+MetalGreymon,Gaiomon,Daring,Reckless
+Monzaemon,KingEtemon,Daring,Daring
+Monzaemon,Callismon,Daring,Reckless
+Crowmon,Varodurumon,Sociable,Sociable
+Crowmon,Ravemon,Sociable,Sociable
+Crowmon,Kuzuhamon,Sociable,Enlightened
+RizeGreymon,Kentaurosmon,Friendly,Strategic
+RizeGreymon,ShineGreymon,Friendly,Friendly
+RizeGreymon,MagnaKidmon,Friendly,Zealous
+Rapidmon,MegaGargomon,Tolerant,Tolerant
+Rapidmon,HiAndromon,Tolerant,Devoted
+LoaderLeomon,BanchoLeomon,Daring,Daring
+LoaderLeomon,MetalGarurumon,Daring,Friendly
+LoaderLeomon,Chaosdramon,Daring,Zealous
+WereGarurumon,Merukimon,Friendly,Friendly
+WereGarurumon,MetalGarurumon,Friendly,Friendly
+Scorpiomon,Vulcanusmon,Opportunistic,Tolerant
+Scorpiomon,Pukumon,Opportunistic,Opportunistic
+Enbarrmon,Kentaurosmon,Sly,Strategic
+Enbarrmon,SkullMammothmon,Sly,Zealous
+Enbarrmon,Craniamon + Enbarrmon,Sly,Devoted
+Antylamon,Dianamon,Strategic,Enlightened
+Antylamon,Cherubimon (Good),Strategic,Strategic
+Antylamon,Cherubimon (Black),Strategic,Strategic
+Meteormon,MetalEtemon,Sociable,Opportunistic
+Meteormon,Boltmon,Sociable,Zealous
+OmniShoutmon,PileVolcanomon,Daring,Friendly
+OmniShoutmon,MagnaKidmon,Daring,Zealous
+OmniShoutmon,Durandamon,Daring,Zealous
+Kimeramon,GranDracmon,Friendly,Zealous
+Kimeramon,Millenniummon,Friendly,Friendly
+Kimeramon,Machinedramon,Friendly,Reckless
+CatchMamemon,PlatinumNumemon,Opportunistic,Sociable
+CatchMamemon,PrinceMamemon,Opportunistic,Sly
+CatchMamemon,MetalGarurumon (Black),Opportunistic,Friendly
+Crescemon,Dianamon,Enlightened,Enlightened
+Crescemon,Cherubimon (Good),Enlightened,Strategic
+Crescemon,LordKnightmon,Enlightened,Daring
+SuperStarmon,Goldramon,Sociable,Enlightened
+SuperStarmon,PrinceMamemon,Sociable,Sly
+SuperStarmon,Justimon,Sociable,Reckless
+SkullBaluchimon,SkullMammothmon,Sociable,Zealous
+SkullBaluchimon,Titamon + SkullBaluchimon,Sociable,Reckless
+SaviorHuckmon,Gankoomon,Friendly,Zealous
+SaviorHuckmon,TigerVespamon,Friendly,Opportunistic
+SaviorHuckmon,Jesmon,Friendly,Friendly
+Sirenmon,MarineAngemon,Strategic,Tolerant
+Sirenmon,Ceresmon,Strategic,Strategic
+Taomon,Venusmon,Enlightened,Tolerant
+Taomon,Sakuyamon,Enlightened,Enlightened
+Taomon,Kuzuhamon,Enlightened,Enlightened
+Digitamamon,Bacchusmon,Reckless,Zealous
+Digitamamon,Titamon,Reckless,Reckless
+SkullMeramon,Beelzemon,Zealous,Zealous
+SkullMeramon,Boltmon,Zealous,Zealous
+SkullMeramon,AvengeKidmon,Zealous,Daring
+Deramon,Varodurumon,Strategic,Sociable
+Deramon,Ceresmon,Strategic,Strategic
+Deramon,PlatinumNumemon,Strategic,Sociable
+Triceramon,Breakdramon,Zealous,Reckless
+Triceramon,UltimateBrachiomon,Zealous,Devoted
+DoruGreymon,Dorugoramon,Reckless,Reckless
+DoruGreymon,Alphamon,Reckless,Friendly
+Knightmon,Zanbamon,Zealous,Reckless
+Knightmon,SlashAngemon,Zealous,Reckless
+Knightmon,LordKnightmon,Zealous,Daring
+Knightmon,Leopardmon,Zealous,Zealous
+Divermon,Neptunemon,Daring,Daring
+Divermon,Plesiomon,Daring,Reckless
+Pandamon,Merukimon,Sociable,Friendly
+Pandamon,MirageGaogamon,Sociable,Zealous
+Pandamon,Justimon,Sociable,Reckless
+Pumpkinmon,Rosemon,Sly,Sociable
+Pumpkinmon,Lotosmon,Sly,Enlightened
+BigMamemon,PlatinumNumemon,Sly,Sociable
+BigMamemon,PrinceMamemon,Sly,Sly
+BigMamemon,GroundLocomon,Sly,Sociable
+Piximon,Venusmon,Tolerant,Tolerant
+Piximon,Ophanimon,Tolerant,Tolerant
+Piximon,ClavisAngemon,Tolerant,Devoted
+HippoGryphonmon,Gryphonmon,Strategic,Strategic
+HippoGryphonmon,Eaglemon,Strategic,Enlightened
+HippoGryphonmon,Dynasmon,Strategic,Enlightened
+Brachiomon,Ouryumon,Devoted,Zealous
+Brachiomon,RustTyrannomon,Devoted,Zealous
+Brachiomon,UltimateBrachiomon,Devoted,Devoted
+Volcanomon,BanchoLeomon,Friendly,Daring
+Volcanomon,PileVolcanomon,Friendly,Friendly
+Volcanomon,Gankoomon,Friendly,Zealous
+Volcanomon,Apollomon,Friendly,Daring
+MasterBlimpmon,GroundLocomon,Sociable,Sociable
+MasterBlimpmon,Gundramon,Sociable,Reckless
+MachGaogamon,MirageGaogamon,Zealous,Zealous
+MachGaogamon,MegaGargomon,Zealous,Tolerant
+Mamemon,Pukumon,Daring,Opportunistic
+Mamemon,PrinceMamemon,Daring,Sly
+MegaSeadramon,JumboGamemon,Strategic,Friendly
+MegaSeadramon,Ouryumon,Strategic,Zealous
+MegaSeadramon,MetalSeadramon,Strategic,Strategic
+MetalMamemon,MetalGarurumon,Daring,Friendly
+MetalMamemon,MagnaKidmon,Daring,Zealous
+Lilamon,Lilithmon,Sociable,Enlightened
+Lilamon,Rosemon,Sociable,Sociable
+Lilamon,Puppetmon,Sociable,Friendly
+Lillymon,Rosemon,Sociable,Sociable
+Lillymon,Ceresmon,Sociable,Strategic
+Locomon,GroundLocomon,Sociable,Sociable
+Locomon,HiAndromon,Sociable,Devoted
+Astamon,Beelzemon,Zealous,Zealous
+Astamon,Plutomon,Zealous,Daring
+Astamon,Belphemon SM,Zealous,Zealous
+Astamon,VenomMyotismon,Zealous,Enlightened
+Arukenimon,Lilithmon,Friendly,Enlightened
+Arukenimon,TyrantKabuterimon,Friendly,Reckless
+Arukenimon,Lotosmon,Friendly,Enlightened
+Myotismon,Creepymon,Enlightened,Enlightened
+Myotismon,MaloMyotismon,Enlightened,Enlightened
+Myotismon,VenomMyotismon,Enlightened,Enlightened
+Etemon,PileVolcanomon,Opportunistic,Friendly
+Etemon,KingEtemon,Opportunistic,Daring
+Etemon,MetalEtemon,Opportunistic,Opportunistic
+Okuwamon,TyrantKabuterimon,Zealous,Reckless
+Okuwamon,HerculesKabuterimon,Zealous,Sly
+Okuwamon,GranKuwagamon,Zealous,Zealous
+Orochimon,Bacchusmon,Daring,Zealous
+Orochimon,Gundramon,Daring,Reckless
+Orochimon,Minervamon,Daring,Friendly
+Garbagemon,JumboGamemon,Sociable,Friendly
+Garbagemon,MetalEtemon,Sociable,Opportunistic
+Gigadramon,Gundramon,Reckless,Reckless
+Gigadramon,Chaosdramon,Reckless,Zealous
+CannonBeemon,MegaGargomon,Opportunistic,Tolerant
+CannonBeemon,TigerVespamon,Opportunistic,Opportunistic
+Groundramon,Megidramon,Reckless,Daring
+Groundramon,Breakdramon,Reckless,Reckless
+Sharkmon,Neptunemon,Reckless,Daring
+Sharkmon,MetalSeadramon,Reckless,Strategic
+Shaujinmon,Barbamon,Friendly,Enlightened
+Shaujinmon,JumboGamemon,Friendly,Friendly
+Shaujinmon,Puppetmon,Friendly,Friendly
+Cherrymon,Puppetmon,Friendly,Friendly
+Cherrymon,Rosemon,Friendly,Sociable
+Cherrymon,GranKuwagamon,Friendly,Zealous
+SkullGreymon,Titamon,Reckless,Reckless
+SkullGreymon,SkullMammothmon,Reckless,Zealous
+SkullSatamon,Barbamon,Enlightened,Enlightened
+SkullSatamon,Piedmon,Enlightened,Strategic
+SkullSatamon,Ebemon,Enlightened,Overprotective
+SkullSeadramon,Leviamon,Strategic,Strategic
+SkullSeadramon,MetalSeadramon,Strategic,Strategic
+DarkSuperStarmon,BeelStarmon,Friendly,Daring
+DarkSuperStarmon,Titamon,Friendly,Reckless
+DarkSuperStarmon,Ravemon,Friendly,Sociable
+Dragomon,Vulcanusmon,Overprotective,Tolerant
+Dragomon,Ebemon,Overprotective,Overprotective
+Tankdramon,Gundramon,Friendly,Reckless
+Tankdramon,Darkdramon,Friendly,Zealous
+ShogunGekomon,KingEtemon,Sly,Daring
+ShogunGekomon,Bacchusmon,Sly,Zealous
+ShogunGekomon,Pukumon,Sly,Opportunistic
+Datamon,Pharaohmon,Strategic,Reckless
+Datamon,Diaboromon,Strategic,Sly
+Phantomon,Sakuyamon,Strategic,Enlightened
+Phantomon,Piedmon,Strategic,Strategic
+Phantomon,Belphemon SM,Strategic,Zealous
+Phantomon,Ravemon,Strategic,Sociable
+BlackKingNumemon,PlatinumNumemon,Sociable,Sociable
+BlackKingNumemon,MetalEtemon,Sociable,Opportunistic
+BlueMeramon,Marsmon,Zealous,Zealous
+BlueMeramon,Pharaohmon,Zealous,Reckless
+Vademon,Ebemon,Overprotective,Overprotective
+Vademon,AvengeKidmon,Overprotective,Daring
+Matadormon,GranDracmon,Zealous,Zealous
+Matadormon,SlashAngemon,Zealous,Reckless
+Matadormon,Kuzuhamon,Zealous,Enlightened
+Mummymon,Pharaohmon,Reckless,Reckless
+Mummymon,HiAndromon,Reckless,Devoted
+Mummymon,AvengeKidmon,Reckless,Daring
+Mistymon,ChaosGallantmon,Enlightened,Reckless
+Mistymon,Zanbamon,Enlightened,Reckless
+Mistymon,MedievalGallantmon,Enlightened,Enlightened
+Mistymon,Dynasmon,Enlightened,Enlightened
+Megadramon,Megidramon,Reckless,Daring
+Megadramon,Machinedramon,Reckless,Reckless
+WarGrowlmon,Megidramon,Daring,Daring
+WarGrowlmon,Gallantmon,Daring,Daring
+WarGrowlmon,ChaosGallantmon,Daring,Reckless
+WarGrowlmon,Chaosdramon,Daring,Zealous
+MetalTyrannomon,RustTyrannomon,Zealous,Zealous
+MetalTyrannomon,Machinedramon,Zealous,Reckless
+MetalTyrannomon,UltimateBrachiomon,Zealous,Devoted
+Lucemon CM,Lucemon SM,Enlightened,Enlightened
+LadyDevimon,Lilithmon,Enlightened,Enlightened
+LadyDevimon,BeelStarmon,Enlightened,Daring
+LadyDevimon,Mastemon,Enlightened,Tolerant
+Wisemon,Creepymon,Enlightened,Enlightened
+Wisemon,ChaosGallantmon,Enlightened,Reckless
+Wisemon,AncientWisemon,Enlightened,Enlightened
+WaruSeadramon,Leviamon,Sly,Strategic
+WaruSeadramon,Megidramon,Sly,Daring
+WaruSeadramon,MetalSeadramon,Sly,Strategic
+Shakkoumon,Goldramon,Overprotective,Enlightened
+Shakkoumon,Junomon,Overprotective,Strategic
+Shakkoumon,Vikemon,Overprotective,Reckless
+Shakkoumon,Magnadramon,Overprotective,Tolerant
+Silphymon,BeelStarmon,Tolerant,Daring
+Silphymon,Minervamon,Tolerant,Friendly
+Silphymon,Valkyrimon,Tolerant,Tolerant
+Dinobeemon,GranKuwagamon,Tolerant,Zealous
+Dinobeemon,TigerVespamon,Tolerant,Opportunistic
+Paildramon,Dorugoramon,Zealous,Reckless
+Paildramon,Imperialdramon DM,Zealous,Zealous
+Paildramon,Darkdramon,Zealous,Zealous
+Infermon,Diaboromon,Sly,Sly
+Infermon,Cherubimon (Black),Sly,Strategic
+Infermon,MaloMyotismon,Sly,Enlightened
+Aldamon,EmperorGreymon,Zealous,Zealous
+Beowolfmon,MagnaGarurumon,Friendly,Friendly
+Apollomon,GraceNovamon,Daring,Enlightened
+Alphamon,Alphamon: Ouryuken,Friendly,Friendly
+Varodurumon,Chaosmon: Valdur Arm,Sociable,Daring
+WarGreymon,Omnimon,Daring,Daring
+Ouryumon,Alphamon: Ouryuken,Zealous,Friendly
+Craniamon,Craniamon + Enbarrmon,Devoted,Devoted
+ShineGreymon,ShineGreymon BM,Friendly,Friendly
+Slayerdramon,Examon,Daring,Reckless
+BanchoLeomon,Chaosmon: Valdur Arm,Daring,Daring
+BanchoLeomon,Chaosmon,Daring,Daring
+Jupitermon,Jupitermon WM,Friendly,Friendly
+Ravemon,Ravemon BM,Sociable,Sociable
+Ceresmon,Ceresmon Medium,Strategic,Strategic
+Ceresmon Medium,Ceresmon,Strategic,Strategic
+Dianamon,GraceNovamon,Enlightened,Enlightened
+Leopardmon,Leopardmon LM,Zealous,Zealous
+Leopardmon LM,Leopardmon,Zealous,Zealous
+MirageGaogamon,MirageGaogamon BM,Zealous,Zealous
+MetalGarurumon,Omnimon,Friendly,Daring
+Rosemon,Rosemon BM,Sociable,Sociable
+Darkdramon,Chaosmon,Zealous,Daring
+Titamon,Titamon + SkullBaluchimon,Reckless,Reckless
+Gallantmon,Gallantmon CM,Daring,Daring
+Bacchusmon,Bacchusmon DM,Zealous,Zealous
+Bacchusmon DM,Bacchusmon,Zealous,Zealous
+Piedmon,Apocalymon,Strategic,Strategic
+Plutomon,ZombiePlutomon,Daring,Daring
+Breakdramon,Examon,Reckless,Reckless
+Beelzemon,Beelzemon BM,Zealous,Zealous
+Belphemon SM,Belphemon RM,Zealous,Zealous
+Minervamon,Mervamon,Friendly,Friendly
+Machinedramon,Millenniummon,Reckless,Friendly
+Junomon,Junomon HM,Strategic,Strategic
+Junomon HM,Junomon,Strategic,Strategic
+Imperialdramon DM,Imperialdramon FM,Zealous,Zealous
+Imperialdramon DM,Imperialdramon PM,Zealous,Zealous
+Imperialdramon FM,Imperialdramon PM,Zealous,Zealous
+Imperialdramon FM,Imperialdramon DM,Zealous,Zealous
+Diaboromon,Armageddemon,Sly,Sly
+EmperorGreymon,Susanomon,Zealous,Zealous
+MagnaGarurumon,MagnaGarurumon (Detached),Friendly,Friendly
+MagnaGarurumon,Susanomon,Friendly,Zealous
+MagnaGarurumon (Detached),MagnaGarurumon,Friendly,Friendly
+Omnimon,Omnimon Zwart,Daring,Friendly
+Omnimon Zwart,Omnimon,Friendly,Daring
+Agumon (Black),Strikedramon,Reckless,Reckless
+Agumon (Black),Tuskmon,Reckless,Zealous
+Agumon (Black),Devimon,Reckless,Enlightened
+Agumon (Black),Coredramon (Blue),Reckless,Daring
+Agumon (Black),Greymon (Blue),Reckless,Reckless
+Gabumon (Black),Minotarumon,Sly,Opportunistic
+Gabumon (Black),BlackGatomon,Sly,Enlightened
+Gabumon (Black),Dobermon,Sly,Sociable
+Gabumon (Black),Dorugamon,Sly,Reckless
+Gabumon (Black),Fugamon,Sly,Sociable
+Gabumon (Black),Garurumon (Black),Sly,Friendly
+Garurumon (Black),SkullSatamon,Friendly,Enlightened
+Garurumon (Black),Pandamon,Friendly,Sociable
+Garurumon (Black),WereGarurumon (Black),Friendly,Friendly
+Greymon (Blue),Wingdramon,Reckless,Daring
+Greymon (Blue),SkullBaluchimon,Reckless,Sociable
+Greymon (Blue),MetalGreymon (Blue),Reckless,Reckless
+MetalGreymon (Blue),BlackWarGreymon,Reckless,Reckless
+MetalGreymon (Blue),Darkdramon,Reckless,Zealous
+MetalGreymon (Blue),Cherubimon (Black),Reckless,Strategic
+WereGarurumon (Black),PileVolcanomon,Friendly,Friendly
+WereGarurumon (Black),MetalGarurumon (Black),Friendly,Friendly
+BlackWarGreymon,Omnimon Zwart,Reckless,Friendly
+MetalGarurumon (Black),Omnimon Zwart,Friendly,Friendly
